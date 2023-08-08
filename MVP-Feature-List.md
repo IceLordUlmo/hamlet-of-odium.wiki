@@ -27,7 +27,7 @@ Hamlet of Odium is a [browser-based](https://en.wikipedia.org/wiki/Browser_game)
 * Logged in users can see a list of items available for purchase.
 * Logged in users can purchase available items they do not have.
 * Logged in users can purchase more of an item they already have.
-* Logged in users can throw away/delete items.
+* Logged in users can sell a number of items up to the total amount that they have.
 
 ## 6. Attacks
 * Logged in users can see a list of trainable attack skill.
