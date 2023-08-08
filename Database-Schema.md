@@ -1,1 +1,1 @@
-![image](https://github.com/IceLordUlmo/hamlet-of-odium/assets/123122343/9d3cf68c-430b-465c-83ff-d1f772f2458c)
+![image](https://github.com/IceLordUlmo/hamlet-of-odium/assets/123122343/58a54bc3-3902-4276-b31c-a14ca7c0a6c4)
