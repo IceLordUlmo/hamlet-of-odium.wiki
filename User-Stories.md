@@ -26,16 +26,63 @@
   * When I'm on the '/login' page
     * I can click on Demo User and log in to a demonstration account without having to type anything in to the form.
 
+### View User
+* As a logged in user I can see my user
+  * While on any part of the site
+    * I can see my name, hp, max hp, experience, level, and ramen.
+    * I can access the items page from here
+
 ### Log Out
 * As a logged in user, I want to see a Log Out button on my character sheet.
   * While on any part of the site
     * I can click on the Log Out button, be logged out and redirected to the login page.
 
-## Stats
-* As a logged in user I can see the stats of my character
-  * While on any part of the site
-    * I can see my hp, max hp, experience, level, and ramen.
-    * I can access the items page from here
+## Items
+
+### Buy
+* As a logged in user I can visit the '/items' page
+  * Shown a list of items and prices
+    * Buy option for any items I have enough ramen to purchase
+      * New items bought are nameable and can be given descriptions
+  * Shows a list of all items I have
+    * Items are re-nameable and able to have their descriptions changed
+  * Show my current items and counts
+
+### Use
+* As a logged in user on the '/items' page
+  * Can click 'use' on an item to use it
+    * The count decreases by 1 or the item disappears if the count is now zero
+
+### Sell
+* As a logged in user on the '/items' page
+  * Can sell items back to the store for one fourth of what they cost
+  * Decreases the count by 1 or the item disappears if the count is now zero
+
+### Drop
+* As a logged in user on the '/items' page
+  * Can drop all of an item, deleting it from inventory
+
+## Attacks
+
+### Learn
+* As a logged in user on the '/attacks' page
+  * Can see a list of available attacks and what they cost
+  * Can train an attack if I can afford it
+    * The attack is added to attacks list with a user-provided name and description
+  * Learned attacks show up as options in a fight
+
+### Upgrade
+* Can upgrade an attack if I can afford the higher cost
+
+### Edit
+* Can rename and/or change the description of a learned attack
+
+### Remove
+* Can forget an attack, deleting it from learned move list
+
+
+
+
 
 ## Map
 
@@ -69,28 +116,3 @@
       * Then redirect back to the last location visited
     * If not defeated, update health bar and go another round
 
-## Items
-
-### Buy
-* As a logged in user I can visit the '/items' page
-  * Shown a list of items and prices
-    * Buy option for any items I have enough ramen to purchase
-  * Show my current items and counts
-
-### Use
-* As a logged in user on the '/items' page
-  * Can click 'use' on an item to use it
-    * The count decreases by 1 or the item disappears if the count is now zero
-
-### Sell
-* As a logged in user on the '/items' page
-  * Can sell items back to the store for one fourth of what they cost
-  * Decreases the count by 1 or the item disappears if the count is now zero
-
-## Attacks
-* As a logged in user on the '/attacks' page
-  * Can see a list of available attacks and what they cost
-  * Can train an attack if I can afford it
-  * Can upgrade an attack if I can afford the higher cost
-  * Can forget an attack if desired
-* Learned attacks show up as options in a fight
