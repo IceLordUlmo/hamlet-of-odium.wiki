@@ -1,1 +1,6 @@
-letters this time
+![image](https://github.com/IceLordUlmo/hamlet-of-odium/assets/123122343/f722c630-67ed-4932-abe4-abe249f66540)
+![image](https://github.com/IceLordUlmo/hamlet-of-odium/assets/123122343/8a7543b7-70a7-4572-9268-343a5ccd10bf)
+![image](https://github.com/IceLordUlmo/hamlet-of-odium/assets/123122343/399a24c2-0ac6-4883-96a4-561ee4dddbb2)
+![image](https://github.com/IceLordUlmo/hamlet-of-odium/assets/123122343/70956aac-841c-4615-9982-4d6dacd16366)
+![image](https://github.com/IceLordUlmo/hamlet-of-odium/assets/123122343/8c802df5-0901-4e9d-b062-fa4442d12372)
+![image](https://github.com/IceLordUlmo/hamlet-of-odium/assets/123122343/12a8ee6b-c4a4-4459-999a-4d62cfaad191)
