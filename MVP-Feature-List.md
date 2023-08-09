@@ -25,20 +25,28 @@ Hamlet of Odium is a [browser-based](https://en.wikipedia.org/wiki/Browser_game)
 * Logged in users can PUT an update to level up an existing attack with a higher level and more ramen.
 * Logged in users can DELETE to forget an attack.
 
-## 4. Map
+## 4. Fights
+* Logged in users GET a fight with a monster from at an encounter they have chosen.
+* Logged in users can POST an attack to a monster which attacks them back, and displays the results of a turn of combat.
+* Logged in users can DELETE a monster if their next attack would defeat it, which gives them experience and money in the form of ramen.
+
+## 5. Equipped items
+* Logged in users can GET what equipment they are wearing.
+* Logged in users can CREATE an equipment for a slot that doesn't have one.
+* Logged in users can PUT improve equipment that is being worn.
+* Logged in users can DELETE equipment to take it off.
+
+## 6. Map
 * Logged in users GET to see a variety of locations they can or cannot visit.
 * Logged in users have available locations that are clickable to navigate into.
 * Logged in users can see unavailable locations which are grayed out and show what character level they're available to visit.
 
-## 5. Locations
+## 7. Locations
 * Logged in users GET are shown the encounters available at a location on the map they have visited.
 * Logged in users POST (with payment amount) to choose which encounter to start from those available.
   * Logged in users see a page explaining the results of the encounter or are taken to a fight, if applicable.
 
-## 6. Fights
-* Logged in users GET a fight with a monster from at an encounter they have chosen.
-* Logged in users can POST an attack to a monster which attacks them back, and displays the results of a turn of combat.
-* Logged in users can DELETE a monster if their next attack would defeat it, which gives them experience and money in the form of ramen.
+
 
 
 
