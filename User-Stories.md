@@ -80,9 +80,28 @@
 ### Remove
 * Can forget an attack, deleting it from learned move list
 
+## Fight
 
+### Fight a Monster
+* As a logged in user with an active fight taking place
+  * While anywhere on the site
+     * Redirected to '/fight'
+  * While on '/fight'
+    * Shown the monster and its current health
+    * Given the option to attack using any available attack
+  * After attack, show the turn result
+    * If monster is defeated, show rewards
+      * Then redirect back to the last location visited
+    * If not defeated, update health bar and go another round
 
-
+## Equipment
+* As a logged in user I can view currently worn equipment
+  * while on '/equipment'
+    * I can see what is being worn
+    * I can create new equipment from pre-requisite item resources
+      * Equipment is named
+    * I can upgrade equipment with further resources
+    * I can take equipment off
 
 ## Map
 
@@ -102,17 +121,5 @@
     * Encounters display with their descriptions and are clickable
     * Fights start after encounters are clicked on if appropriate
 
-## Fight
 
-### Fight a Monster
-* As a logged in user with an active fight taking place
-  * While anywhere on the site
-     * Redirected to '/fight'
-  * While on '/fight'
-    * Shown the monster and its current health
-    * Given the option to attack using any available attack
-  * After attack, show the turn result
-    * If monster is defeated, show rewards
-      * Then redirect back to the last location visited
-    * If not defeated, update health bar and go another round
 
